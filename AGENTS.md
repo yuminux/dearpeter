@@ -1,7 +1,8 @@
 # DearPeter AGENTS.md
 
 ## Project Overview
-- Build a Peter Parker(Spider-man) AI chatbot by fine-tuning an open-weight language model.
+- Build a chatbot that is unified personality of three Peter Parker in three Spider-Man movies.
+- Observe how the chatbot’s personality evolves by applying prompts, RAG, and fine-tuning, in that order.
 - Use Python and FastAPI for backend development.
 - MLX is being considered for training and inference but is not finalized.
 - This is a learning-oriented project. Prioritize understanding over implementation speed.
